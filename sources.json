@@ -1,0 +1,172 @@
+[
+  {
+    "id": "bdjobs",
+    "name": "BD Jobs",
+    "url": "https://www.bdjobs.com/",
+    "category": "all",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "alljobs_teletalk",
+    "name": "All Jobs Teletalk",
+    "url": "https://alljobs.teletalk.com.bd/jobs/government",
+    "category": "govt",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "bpsc",
+    "name": "BPSC (সরকারি কর্ম কমিশন)",
+    "url": "https://bpsc.gov.bd/pages/notices",
+    "category": "bcs_psc",
+    "type": "govt_table",
+    "enabled": true
+  },
+  {
+    "id": "bangladesh_bank",
+    "name": "বাংলাদেশ ব্যাংক E-Recruitment",
+    "url": "https://erecruitment.bb.org.bd/onlineapp/joblist.php",
+    "category": "bank",
+    "type": "govt_table",
+    "enabled": true
+  },
+  {
+    "id": "smartjob",
+    "name": "Smart Job (Govt Portal)",
+    "url": "https://smartjob.portal.gov.bd/",
+    "category": "govt",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "chakri",
+    "name": "Chakri.com",
+    "url": "https://www.chakri.com/",
+    "category": "private",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "jobsbd",
+    "name": "Jobs BD",
+    "url": "https://jobsbd.com/",
+    "category": "private",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "job_com_bd",
+    "name": "Job.com.bd",
+    "url": "https://job.com.bd/",
+    "category": "private",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "skill_jobs",
+    "name": "Skill Jobs",
+    "url": "https://skill.jobs/",
+    "category": "private",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "linkedin_jobs",
+    "name": "LinkedIn Jobs",
+    "url": "https://www.linkedin.com/jobs/",
+    "category": "private",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "prothomalo_jobs",
+    "name": "Prothom Alo Jobs (প্রথম আলো)",
+    "url": "https://www.prothomalo.com/chakri",
+    "category": "all",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "chakrirkhobor",
+    "name": "Chakrir Khobor",
+    "url": "https://chakrirkhobor.net/",
+    "rss_url": "https://chakrirkhobor.net/feed/",
+    "category": "govt",
+    "type": "rss_or_html",
+    "enabled": true
+  },
+  {
+    "id": "bikroy_jobs",
+    "name": "Bikroy Jobs",
+    "url": "https://bikroy.com/jobs",
+    "category": "private",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "shomvob",
+    "name": "Shomvob",
+    "url": "https://shomvob.com/",
+    "category": "private",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "nextjobz",
+    "name": "NextJobz",
+    "url": "https://nextjobz.com.bd/gov-jobs",
+    "category": "govt",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "careerjet_bd",
+    "name": "Careerjet Bangladesh",
+    "url": "https://www.careerjet.com.bd/",
+    "category": "private",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "indeed",
+    "name": "Indeed",
+    "url": "https://www.indeed.com/",
+    "category": "private",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "dhakapost_jobs",
+    "name": "Dhaka Post (চাকরির খবর)",
+    "url": "https://www.dhakapost.com/jobs-career",
+    "category": "all",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "tbsnews_jobs",
+    "name": "The Business Standard (Jobs)",
+    "url": "https://www.tbsnews.net/jobs",
+    "category": "all",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "banglatribune_jobs",
+    "name": "Bangla Tribune (চাকরির খবর)",
+    "url": "https://www.banglatribune.com/jobs",
+    "category": "all",
+    "type": "html_links",
+    "enabled": true
+  },
+  {
+    "id": "ziggasa",
+    "name": "Ziggasa",
+    "url": "https://ziggasa.com/",
+    "rss_url": "https://ziggasa.com/feed/",
+    "category": "govt",
+    "type": "rss_or_html",
+    "enabled": true
+  }
+]

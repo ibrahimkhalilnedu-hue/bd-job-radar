@@ -1,0 +1,9 @@
+{
+  "name": "BD Job Radar — চাকরির সার্কুলার ট্র্যাকার",
+  "short_name": "BD Job Radar",
+  "description": "প্রতিদিন অটো-আপডেট হওয়া বাংলাদেশের সরকারি, বিসিএস, ব্যাংক ও বেসরকারি চাকরির সার্কুলার অ্যাপ।",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0f766e"
+}
