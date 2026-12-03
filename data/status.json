@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T10:28:25.827026+06:00",
+  "updated_at": "2026-12-03T22:22:36.131583+06:00",
   "total_sources": 21,
-  "healthy_sources": 15,
+  "healthy_sources": 13,
   "sources": [
     {
       "id": "bdjobs",
@@ -12,8 +12,8 @@
       "count": 0,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:25.827255+06:00",
-      "elapsed_sec": 1.4
+      "checked_at": "2026-12-03T22:22:36.132018+06:00",
+      "elapsed_sec": 1.89
     },
     {
       "id": "alljobs_teletalk",
@@ -24,8 +24,8 @@
       "count": 0,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:25.827616+06:00",
-      "elapsed_sec": 1.4
+      "checked_at": "2026-12-03T22:22:36.132479+06:00",
+      "elapsed_sec": 2.55
     },
     {
       "id": "bpsc",
@@ -36,20 +36,20 @@
       "count": 10,
       "method": "govt_table",
       "error": "",
-      "checked_at": "2026-12-03T10:28:25.827918+06:00",
-      "elapsed_sec": 2.2
+      "checked_at": "2026-12-03T22:22:36.132923+06:00",
+      "elapsed_sec": 1.71
     },
     {
       "id": "bangladesh_bank",
       "name": "বাংলাদেশ ব্যাংক E-Recruitment",
       "url": "https://erecruitment.bb.org.bd/onlineapp/joblist.php",
       "category": "bank",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "method": "govt_table",
-      "error": "",
-      "checked_at": "2026-12-03T10:28:25.828157+06:00",
-      "elapsed_sec": 2.52
+      "method": "",
+      "error": "HTTPSConnectionPool(host='erecruitment.bb.org.bd', port=443): Max retries exceeded with url: /onlineapp/joblist.php (Caused by NameResolutionError(\"HTTPSConnection(host='erecruitme",
+      "checked_at": "2026-12-03T22:22:36.133158+06:00",
+      "elapsed_sec": 11.25
     },
     {
       "id": "smartjob",
@@ -60,8 +60,8 @@
       "count": 0,
       "method": "",
       "error": "HTTPSConnectionPool(host='smartjob.portal.gov.bd', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='smartjob.portal.gov.bd', port=4",
-      "checked_at": "2026-12-03T10:28:25.828539+06:00",
-      "elapsed_sec": 0.01
+      "checked_at": "2026-12-03T22:22:36.136418+06:00",
+      "elapsed_sec": 0.06
     },
     {
       "id": "chakri",
@@ -72,8 +72,8 @@
       "count": 0,
       "method": "",
       "error": "523 Server Error: <none> for url: https://www.chakri.com/",
-      "checked_at": "2026-12-03T10:28:25.831380+06:00",
-      "elapsed_sec": 1.78
+      "checked_at": "2026-12-03T22:22:36.138569+06:00",
+      "elapsed_sec": 3.5
     },
     {
       "id": "jobsbd",
@@ -84,20 +84,20 @@
       "count": 0,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:25.835203+06:00",
-      "elapsed_sec": 2.52
+      "checked_at": "2026-12-03T22:22:36.194791+06:00",
+      "elapsed_sec": 2.83
     },
     {
       "id": "job_com_bd",
       "name": "Job.com.bd",
       "url": "https://job.com.bd/",
       "category": "private",
-      "ok": true,
-      "count": 24,
-      "method": "html_links",
-      "error": "",
-      "checked_at": "2026-12-03T10:28:27.229889+06:00",
-      "elapsed_sec": 2.25
+      "ok": false,
+      "count": 0,
+      "method": "",
+      "error": "HTTPSConnectionPool(host='job.com.bd', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.com.bd', port=443) at 0x77a629faea90>, ",
+      "checked_at": "2026-12-03T22:22:37.843383+06:00",
+      "elapsed_sec": 20.38
     },
     {
       "id": "skill_jobs",
@@ -108,20 +108,20 @@
       "count": 0,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:27.231636+06:00",
-      "elapsed_sec": 0.93
+      "checked_at": "2026-12-03T22:22:38.027687+06:00",
+      "elapsed_sec": 0.87
     },
     {
       "id": "linkedin_jobs",
       "name": "LinkedIn Jobs",
       "url": "https://www.linkedin.com/jobs/",
       "category": "private",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "method": "html_links",
-      "error": "",
-      "checked_at": "2026-12-03T10:28:27.608851+06:00",
-      "elapsed_sec": 0.23
+      "method": "",
+      "error": "429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs/",
+      "checked_at": "2026-12-03T22:22:38.687584+06:00",
+      "elapsed_sec": 0.15
     },
     {
       "id": "prothomalo_jobs",
@@ -132,8 +132,8 @@
       "count": 0,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:27.840042+06:00",
-      "elapsed_sec": 0.74
+      "checked_at": "2026-12-03T22:22:38.842020+06:00",
+      "elapsed_sec": 1.26
     },
     {
       "id": "chakrirkhobor",
@@ -144,8 +144,8 @@
       "count": 25,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:28.026036+06:00",
-      "elapsed_sec": 1.91
+      "checked_at": "2026-12-03T22:22:38.899021+06:00",
+      "elapsed_sec": 1.48
     },
     {
       "id": "bikroy_jobs",
@@ -156,8 +156,8 @@
       "count": 0,
       "method": "",
       "error": "403 Client Error: Forbidden for url: https://bikroy.com/jobs",
-      "checked_at": "2026-12-03T10:28:28.160776+06:00",
-      "elapsed_sec": 0.02
+      "checked_at": "2026-12-03T22:22:39.021224+06:00",
+      "elapsed_sec": 0.13
     },
     {
       "id": "shomvob",
@@ -168,8 +168,8 @@
       "count": 1,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:28.185720+06:00",
-      "elapsed_sec": 1.57
+      "checked_at": "2026-12-03T22:22:39.152579+06:00",
+      "elapsed_sec": 1.36
     },
     {
       "id": "nextjobz",
@@ -180,20 +180,20 @@
       "count": 3,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:28.343831+06:00",
-      "elapsed_sec": 1.49
+      "checked_at": "2026-12-03T22:22:39.643827+06:00",
+      "elapsed_sec": 1.18
     },
     {
       "id": "careerjet_bd",
       "name": "Careerjet Bangladesh",
       "url": "https://www.careerjet.com.bd/",
       "category": "private",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "method": "",
-      "error": "HTTPSConnectionPool(host='www.careerjet.com.bd', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.careerjet.com.bd', port=443) ",
-      "checked_at": "2026-12-03T10:28:28.353563+06:00",
-      "elapsed_sec": 60.33
+      "method": "html_links",
+      "error": "",
+      "checked_at": "2026-12-03T22:22:40.106652+06:00",
+      "elapsed_sec": 0.46
     },
     {
       "id": "indeed",
@@ -204,8 +204,8 @@
       "count": 0,
       "method": "",
       "error": "403 Client Error: Forbidden for url: https://www.indeed.com/",
-      "checked_at": "2026-12-03T10:28:28.584069+06:00",
-      "elapsed_sec": 0.03
+      "checked_at": "2026-12-03T22:22:40.382015+06:00",
+      "elapsed_sec": 0.09
     },
     {
       "id": "dhakapost_jobs",
@@ -216,8 +216,8 @@
       "count": 18,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:28.611955+06:00",
-      "elapsed_sec": 0.33
+      "checked_at": "2026-12-03T22:22:40.475158+06:00",
+      "elapsed_sec": 0.35
     },
     {
       "id": "tbsnews_jobs",
@@ -228,8 +228,8 @@
       "count": 16,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:28.946492+06:00",
-      "elapsed_sec": 1.42
+      "checked_at": "2026-12-03T22:22:40.512475+06:00",
+      "elapsed_sec": 1.35
     },
     {
       "id": "banglatribune_jobs",
@@ -240,8 +240,8 @@
       "count": 0,
       "method": "",
       "error": "403 Client Error: Forbidden for url: https://www.banglatribune.com/jobs",
-      "checked_at": "2026-12-03T10:28:29.476662+06:00",
-      "elapsed_sec": 0.06
+      "checked_at": "2026-12-03T22:22:40.572062+06:00",
+      "elapsed_sec": 0.12
     },
     {
       "id": "ziggasa",
@@ -252,8 +252,8 @@
       "count": 25,
       "method": "html_links",
       "error": "",
-      "checked_at": "2026-12-03T10:28:29.540845+06:00",
-      "elapsed_sec": 0.74
+      "checked_at": "2026-12-03T22:22:40.697356+06:00",
+      "elapsed_sec": 1.57
     }
   ]
 }
