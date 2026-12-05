@@ -1,8 +1,346 @@
 {
-  "updated_at": "2026-12-05T08:51:25.742709+06:00",
-  "total_jobs": 207,
-  "new_in_last_run": 3,
+  "updated_at": "2026-12-05T20:42:07.512019+06:00",
+  "total_jobs": 233,
+  "new_in_last_run": 26,
   "jobs": [
+    {
+      "id": "f3e9c7380f016c",
+      "title": "Engineering & IT",
+      "url": "https://jobsbd.com/browse-jobs?search=Software",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "e4d7c2a4810f5a",
+      "title": "Find the right job Search open roles by skill, company and location. Browse jobs React developer · Dhaka Frontend Developer Dhaka · Full time New UI Engineer Remote · Full time New",
+      "url": "https://jobsbd.com/browse-jobs",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "6f58f13847ab26",
+      "title": "Career Feed Openings and updates for the goal you set. Open Career Feed A new React role matches your goal Career fair this Saturday",
+      "url": "https://jobsbd.com/careeros/feed",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "d3b7f665cdcc08",
+      "title": "AI Assistant Beta",
+      "url": "https://jobsbd.com/ai-agent-chat",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "3a6efb930a52e3",
+      "title": "TalentOS for employers Post jobs, review applicants and manage hiring stages. Explore employer solutions",
+      "url": "https://jobsbd.com/corporate",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "cfc71ef3af7dc4",
+      "title": "Govt Job Circulars",
+      "url": "https://jobsbd.com/360?tab=govt",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "govt",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "e28b12f41e54c2",
+      "title": "Career Workspace",
+      "url": "https://jobsbd.com/careeros",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "9c1aed5e6c9c9e",
+      "title": "Career Advisor",
+      "url": "https://jobsbd.com/careeros/advisor",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "cad7d0208cf3c9",
+      "title": "Career Toolkit",
+      "url": "https://jobsbd.com/360?tab=career",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "7eefe2e1da547a",
+      "title": "Explore Career 360",
+      "url": "https://jobsbd.com/360",
+      "source_id": "jobsbd",
+      "source_name": "Jobs BD",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "bfece171de633d",
+      "title": "Engineering & IT",
+      "url": "https://skill.jobs/browse-jobs?search=Software",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "1db326e1740929",
+      "title": "Find the right job Search open roles by skill, company and location. Browse jobs React developer · Dhaka Frontend Developer Dhaka · Full time New UI Engineer Remote · Full time New",
+      "url": "https://skill.jobs/browse-jobs",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "a4cea4d9dff21d",
+      "title": "Career Feed Openings and updates for the goal you set. Open Career Feed A new React role matches your goal Career fair this Saturday",
+      "url": "https://skill.jobs/careeros/feed",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "f42c1f80da81d9",
+      "title": "Career events (opens in a new tab)",
+      "url": "https://event.skill.jobs",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "a5249f11aa9645",
+      "title": "AI Assistant Beta",
+      "url": "https://skill.jobs/ai-agent-chat",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "726ac3d86aadaa",
+      "title": "TalentOS for employers Post jobs, review applicants and manage hiring stages. Explore employer solutions",
+      "url": "https://skill.jobs/corporate",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "9b435b261dc746",
+      "title": "Govt Job Circulars",
+      "url": "https://skill.jobs/360?tab=govt",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "govt",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "f5e9529c6d0264",
+      "title": "Career Workspace",
+      "url": "https://skill.jobs/careeros",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "1f19427e26d1e8",
+      "title": "Career Advisor",
+      "url": "https://skill.jobs/careeros/advisor",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "b34444e04556a2",
+      "title": "Career Toolkit",
+      "url": "https://skill.jobs/360?tab=career",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "46a5d39a472f10",
+      "title": "Explore Career 360",
+      "url": "https://skill.jobs/360",
+      "source_id": "skill_jobs",
+      "source_name": "Skill Jobs",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "2f02ae6d58893b",
+      "title": "আকিজ বশির গ্রুপে নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ আকিজ বশির গ্রুপ নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ করেছে। প্রতিষ্ঠানটি সেফটি সুপারভাইজার পদে জনবল নিয়োগের লক্ষ্যে এ বিজ্ঞপ্তি দিয়েছে। গত ০২...",
+      "url": "https://www.dhakapost.com/jobs-career/503129",
+      "source_id": "dhakapost_jobs",
+      "source_name": "Dhaka Post (চাকরির খবর)",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "b0c5907316b283",
+      "title": "ডিজিটাল মার্কেটিং বিভাগে নিয়োগ দেবে রূপায়ন গ্রুপ",
+      "url": "https://www.dhakapost.com/jobs-career/503121",
+      "source_id": "dhakapost_jobs",
+      "source_name": "Dhaka Post (চাকরির খবর)",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "ef145863080fdd",
+      "title": "নিয়োগ দেবে ইবনে সিনা, আবেদন চলবে আরও ৫ দিন",
+      "url": "https://www.dhakapost.com/jobs-career/503107",
+      "source_id": "dhakapost_jobs",
+      "source_name": "Dhaka Post (চাকরির খবর)",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "010bb0ea51e3d1",
+      "title": "স্কয়ার গ্রুপে জব সার্কুলার, বয়স ১৮ হলেই আবেদন করুন",
+      "url": "https://www.dhakapost.com/jobs-career/503100",
+      "source_id": "dhakapost_jobs",
+      "source_name": "Dhaka Post (চাকরির খবর)",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
+    {
+      "id": "edd91e2db81a70",
+      "title": "সেভ দ্য চিলড্রেনে চাকরি, আবেদন শেষ ১৩ ডিসেম্বর",
+      "url": "https://www.dhakapost.com/jobs-career/503090",
+      "source_id": "dhakapost_jobs",
+      "source_name": "Dhaka Post (চাকরির খবর)",
+      "category": "private",
+      "published_date": "",
+      "deadline": "",
+      "summary": "",
+      "first_seen": "2026-12-05T20:42:07.512019+06:00",
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
+    },
     {
       "id": "be6baf0e21a91c",
       "title": "সরাসরি সাক্ষাৎকারে নিয়োগ দেবে আবুল খায়ের গ্রুপ আবুল খায়ের গ্রুপ নিয়োগ বিজ্ঞপ্তি প্রকাশ করেছে। প্রতিষ্ঠানটি প্রাইম অফিসার পদে জনবল নিয়োগের লক্ষ্যে এ বিজ্ঞপ্তি দিয়েছে। আগ্রহী প্রার্থীরা...",
@@ -27,7 +365,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-05T08:51:25.742709+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "6c98008826642f",
@@ -40,7 +378,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-05T08:51:25.742709+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "1f8adf139e4ef1",
@@ -53,7 +391,7 @@
       "deadline": "",
       "summary": "চাকরি দেবে আকিজ প্লাস্টিকস, বয়স ৪০ হলেও আবেদন করুন আকিজ গ্রুপের অঙ্গপ্রতিষ্ঠান আকিজ প্লাস্টিকস নিয়োগ বিজ্ঞপ্তি প্রকাশ করেছে। বাণিজ্যিক প্রতিষ্ঠানটি অ্যাসিস্ট্যান্ট ম্যানেজার /ডেপুটি ম্যানেজার পদে জনবল নিয়োগের লক্ষ্যে এ.",
       "first_seen": "2026-12-03T22:22:36.131583+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "90cef8ebe9e477",
@@ -66,7 +404,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T22:22:36.131583+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "93cfc762481d97",
@@ -105,7 +443,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T22:22:36.131583+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "6f8c1503697a15",
@@ -118,7 +456,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T22:22:36.131583+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "90a2e9863536b3",
@@ -131,7 +469,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T22:22:36.131583+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "ab7b7a35b292b4",
@@ -144,7 +482,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T22:22:36.131583+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "3e23b559030095",
@@ -547,7 +885,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T10:28:25.827026+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "eafdc3c93f42be",
@@ -560,7 +898,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T10:28:25.827026+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "c80b43ccdaea4b",
@@ -573,7 +911,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T10:28:25.827026+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "c0ea92bcc84e9a",
@@ -586,7 +924,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T10:28:25.827026+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "e1da676bee5d42",
@@ -599,7 +937,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-03T10:28:25.827026+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "4edc5d699b8179",
@@ -664,7 +1002,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-02T22:08:26.807772+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "331096c5c9edeb",
@@ -677,7 +1015,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-02T22:08:26.807772+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "6b06109d0d7109",
@@ -768,7 +1106,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-02T10:08:24.253609+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "27e2efb784412d",
@@ -859,7 +1197,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-01T22:00:30.166370+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "542a30c15ab80a",
@@ -872,7 +1210,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-12-01T22:00:30.166370+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "e8dbd6feb86ceb",
@@ -885,7 +1223,7 @@
       "deadline": "",
       "summary": "১০ | বাংলাদেশ সরকারী কর্ম কমিশন এর ওয়েবসাইটের পাশাপাশি টেলিটক লি: এর ওয়েবসাইটে কর্ম কমিশনের ফলাফল প্রকাশ সংক্রান্ত সভার কার্যবিবরণী |  |  | ২৫-০২-২০২০ | দেখুন",
       "first_seen": "2026-12-01T09:49:06.372105+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "56291b9f3422f9",
@@ -1093,7 +1431,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-30T20:55:47.546964+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "3c8698581ec88d",
@@ -1106,7 +1444,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-30T20:55:47.546964+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "9578783f6f9b01",
@@ -1119,7 +1457,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-30T20:55:47.546964+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "aedd4db58c3f62",
@@ -1132,7 +1470,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-30T20:55:47.546964+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "840cabec2aace3",
@@ -1145,7 +1483,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-30T20:55:47.546964+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "52658e563a8a11",
@@ -1158,7 +1496,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-30T20:55:47.546964+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "8a1b7087c154a6",
@@ -1197,7 +1535,7 @@
       "deadline": "",
       "summary": "১০ | ১৯৭২-২০২৪ সাল পর্যন্ত বাংলাদেশ সরকারী কর্ম কমিশনে দায়িত্ব পালনকারী সদস্যবৃন্দের নাম ও কার্যকাল |  |  | ৩০-১০-২০২৪ | দেখুন",
       "first_seen": "2026-11-30T08:53:30.674585+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "30801c3603361a",
@@ -1210,7 +1548,7 @@
       "deadline": "",
       "summary": "৮ | বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের কম্পিউটার অপারেটর ও ডাটা এন্ট্রি অপারেটর পদের চূড়ান্ত ফলাফল প্রকাশ। |  |  | ৩০-০৮-২০২৬ | দেখুন",
       "first_seen": "2026-11-30T08:53:30.674585+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "320ad8b2a2eafb",
@@ -1223,7 +1561,7 @@
       "deadline": "",
       "summary": "৯ | বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের গাড়িচালক, অফিস সহায়ক, নিরাপত্তা প্রহরী ও পরিচ্ছন্নতা কর্মী পদের চূড়ান্ত ফলাফল |  |  | ১০-০৮-২০২৬ | দেখুন",
       "first_seen": "2026-11-30T08:53:30.674585+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "4667624849eb2f",
@@ -1236,7 +1574,7 @@
       "deadline": "",
       "summary": "৭ | বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৯ (নয়) ক্যাটাগরি পদের যোগদান |  |  | ০৯-০৯-২০২৬ | দেখুন",
       "first_seen": "2026-11-30T08:53:30.674585+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "1ed6fe7b94cbce",
@@ -1301,7 +1639,7 @@
       "deadline": "",
       "summary": "১ | জনাব মোঃ ওমর ফারুক ভূঁইয়া, কম্পিউটার অপারেটর পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত প্রার্থীর নিয়োগপত্র। |  |  | ১৭-১০-২০২৬ | দেখুন",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "3f71816face93b",
@@ -1314,7 +1652,7 @@
       "deadline": "",
       "summary": "২ | (একই তারিখ ও স্মারকে প্রতিস্থাপিত) সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত ৩ (তিন) জন প্রার্থীর নিয়োগপত্র। |  |  | ১৫-১০-২০২৬ | দেখুন",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "4adbab764682b3",
@@ -1327,7 +1665,7 @@
       "deadline": "",
       "summary": "৩ | জনাব মোঃ সাকিল হোসেন, হিসাব সহকারী এর নিয়োগপত্র। |  |  | ১৫-১০-২০২৬ | দেখুন",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "34781ac9b6cca3",
@@ -1340,7 +1678,7 @@
       "deadline": "",
       "summary": "৪ | জনাব মিত্র ময় চাকমা, কম্পিউটার মুদ্রাক্ষরিক এর নিয়োগপত্র। |  |  | ১৫-১০-২০২৬ | দেখুন",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "9e2dcdc56548d2",
@@ -1353,7 +1691,7 @@
       "deadline": "",
       "summary": "৫ | অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত ৬ (ছয়) জন প্রার্থীর নিয়োগপত্র। |  |  | ১৫-১০-২০২৬ | দেখুন",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "80af7127b1d83f",
@@ -1431,7 +1769,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "34b507f283b1c2",
@@ -1444,7 +1782,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "eb1f1c851ad1e5",
@@ -1457,7 +1795,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "7f750b6371f577",
@@ -1470,7 +1808,7 @@
       "deadline": "",
       "summary": "DMLC Job Circular Apply 2026 - www.dmlc.gov.bd. 30 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "16ac93adb468d5",
@@ -1483,7 +1821,7 @@
       "deadline": "",
       "summary": "Bangladesh Ordnance Factories BOF Job Circular 2026 30 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "d47ade3b2451d7",
@@ -1496,7 +1834,7 @@
       "deadline": "",
       "summary": "SEHEO NGO Job Circular Apply 2026 - www.seheobd.org 30 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "81e42700b1b5b1",
@@ -1509,7 +1847,7 @@
       "deadline": "",
       "summary": "BOF Teletalk Com Bd Apply 2026 - bof.teletalk.com.bd 30 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "94f3ee59a98a2b",
@@ -1522,7 +1860,7 @@
       "deadline": "",
       "summary": "BDREN Govt Job Circular Apply 2026 - www.bdren.net.bd 29 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "e9373ef0e1067b",
@@ -1535,7 +1873,7 @@
       "deadline": "",
       "summary": "PMGSC Teletalk Apply Admit Card 2026 - pmgsc.teletalk.com.bd 28 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "f847d618f7d5f2",
@@ -1548,7 +1886,7 @@
       "deadline": "",
       "summary": "DGHSC Teletalk Job Circular 2026 - dghsc.teletalk.com.bd 28 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "73d510dbce7815",
@@ -1561,7 +1899,7 @@
       "deadline": "",
       "summary": "SKT Teletalk Apply Admit Card 2026 - skt.teletalk.com.bd 21 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "3954df454dd108",
@@ -1574,7 +1912,7 @@
       "deadline": "",
       "summary": "BRTC Teletalk Apply Admit Card 2026 - brtc.teletalk.com.bd 21 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "21d8ac09fb1d01",
@@ -1587,7 +1925,7 @@
       "deadline": "",
       "summary": "NAPD Govt Job Circular Apply 2026 - www.napd.gov.bd 21 Oct 2026",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "1d6b37f1b88dfe",
@@ -1600,7 +1938,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "6a972330b16703",
@@ -1613,7 +1951,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "da39b35f5bbca2",
@@ -1626,7 +1964,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "45d28d7b3573d5",
@@ -1639,7 +1977,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "fcc7a8f6e2af6b",
@@ -1652,7 +1990,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "51d63e75e1ac9f",
@@ -1665,7 +2003,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "325049d5b8fba5",
@@ -1678,7 +2016,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "7488a042bf2281",
@@ -1691,7 +2029,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "1b92094f0215e3",
@@ -1704,7 +2042,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "0493136f0863bd",
@@ -1717,7 +2055,7 @@
       "deadline": "",
       "summary": "CGA Govt Job Circular Apply 2022 - www.cga.gov.bd 13 Mar 2022",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "dd59c3c060e758",
@@ -1730,7 +2068,7 @@
       "deadline": "",
       "summary": "Bangladesh Bank Job Circular 2024 - erecruitment.bb.org.bd 21 Mar 2024",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "61696a8624cff7",
@@ -1743,7 +2081,7 @@
       "deadline": "",
       "summary": "DGFP Govt Job Circular Apply 2024 - www.dgfp.gov.bd 05 Apr 2024",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "f86502d1103923",
@@ -1756,7 +2094,7 @@
       "deadline": "",
       "summary": "Brac Job Circular Apply 2025 - www.brac.net 03 Nov 2025",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "2e801ef707fca7",
@@ -1769,7 +2107,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "80f69b99f3ba71",
@@ -1782,7 +2120,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "5d3ba4f83ed10c",
@@ -1795,7 +2133,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "884195ce854174",
@@ -1938,7 +2276,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "f2531f04fdd78c",
@@ -1951,7 +2289,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "edf06d275308e0",
@@ -1964,7 +2302,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "f820b0e0b63d8a",
@@ -1977,7 +2315,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "aef3026bae42a6",
@@ -1990,7 +2328,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "24d4efbb764b4f",
@@ -2003,7 +2341,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "4a4c5c22ee26dc",
@@ -2016,7 +2354,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "d64ca3ce6fd2ff",
@@ -2172,7 +2510,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "9ecacb163d1e55",
@@ -2185,7 +2523,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "b44839d2969224",
@@ -2198,7 +2536,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "6bfd0e905a86da",
@@ -2211,7 +2549,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "79f54dafec14ae",
@@ -2224,7 +2562,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "23e5fbe1ce570e",
@@ -2237,7 +2575,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "3cdcd9d7899ec9",
@@ -2250,7 +2588,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "4b36b150be7cc9",
@@ -2263,7 +2601,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "bc3ce9c3b844d0",
@@ -2380,7 +2718,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "d7418d19f8b67a",
@@ -2393,7 +2731,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "ea7d43710f5a57",
@@ -2406,7 +2744,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "3863db58131092",
@@ -2523,7 +2861,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "e83553eea5af2c",
@@ -2536,7 +2874,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "07a0167234b70f",
@@ -2601,7 +2939,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "f34ca16a1906cd",
@@ -2614,7 +2952,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "4a90b62a05f338",
@@ -2627,7 +2965,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "eb1976da3f0aa6",
@@ -2640,7 +2978,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "0a95c7876d0de4",
@@ -2653,7 +2991,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "0c73c286a1bcdb",
@@ -2666,7 +3004,7 @@
       "deadline": "to apply. 106 ১০৬ খোলা Govt Jo",
       "summary": "Govt Job Circular সরকারি চাকরির খবর Every government job circular we publish, newest first. Each post links to the official notice and the Teletalk application site, with the number of posts and the last date to apply. 1",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "01246a5ce67178",
@@ -2679,7 +3017,7 @@
       "deadline": "and how to apply. 23 ২৩ খোলা P",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     },
     {
       "id": "65f8b066a2f79c",
@@ -2692,7 +3030,7 @@
       "deadline": "",
       "summary": "",
       "first_seen": "2026-11-29T22:03:27.561832+06:00",
-      "last_seen": "2026-12-05T08:51:25.742709+06:00"
+      "last_seen": "2026-12-05T20:42:07.512019+06:00"
     }
   ]
 }
